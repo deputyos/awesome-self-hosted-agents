@@ -22,6 +22,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Self-improving assistant from Nous Research that remembers preferences, turns routines into skills and runs scheduled tasks.
 - [Khoj](https://github.com/khoj-ai/khoj) - Self-hostable second brain that answers questions from your notes, documents and the web, with custom agents and scheduled automations.
 - [Leon](https://github.com/leon-ai/leon) - Open source personal assistant that can run on your own server, with skills, memory and a tool system.
+- [LocalAGI](https://github.com/mudler/LocalAGI) - Self-hostable agent platform for running agents on local models through LocalAI, with tools, memory and a web interface.
 - [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - Agent that runs code on your computer to carry out tasks, designed to work with open models.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Personal assistant gateway that connects a model to the chat apps you already use, with skills, memory and voice.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Software engineering agent that writes, runs and fixes code in a sandbox and can open pull requests.
