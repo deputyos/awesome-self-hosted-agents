@@ -20,6 +20,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Agent Zero](https://github.com/agent0ai/agent-zero) - General-purpose agent framework that gives the agent its own Linux environment for research, documents and data work.
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - Desktop and server app for chatting with documents and running agents on local or remote models.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Self-improving assistant from Nous Research that remembers preferences, turns routines into skills and runs scheduled tasks.
+- [Hob Bot](https://github.com/hob-bot/hob-bot) - Self-hosted personal AI agent with background jobs, chat channels and MCP support (source-available under Hob Community License; 1.33.0 and earlier are MIT).
 - [Khoj](https://github.com/khoj-ai/khoj) - Self-hostable second brain that answers questions from your notes, documents and the web, with custom agents and scheduled automations.
 - [Leon](https://github.com/leon-ai/leon) - Open source personal assistant that can run on your own server, with skills, memory and a tool system.
 - [LocalAGI](https://github.com/mudler/LocalAGI) - Self-hostable agent platform for running agents on local models through LocalAI, with tools, memory and a web interface.
