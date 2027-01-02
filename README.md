@@ -52,6 +52,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Chat channels and remote access
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Shared MCP chat rooms, local Desktop node:sqlite Mini-Server, OpenClaw channel plugin, and TypeScript/Python SDKs for coordinating personal coding agents across local harnesses (Apache-2.0 and MIT).
 - [matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk) - Rust SDK for building Matrix clients and bots, including end-to-end encryption.
 - [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) - Python library for the Telegram Bot API, used to give agents a Telegram interface.
 - [signal-cli](https://github.com/AsamK/signal-cli) - Unofficial command-line, JSON-RPC and D-Bus interface to Signal, used by agents to send and receive Signal messages.
